@@ -2,7 +2,7 @@ Welcome to the a-29b-community wiki!
 
 ## FAQ
 
-### Why sometimes the CCIP piper desapear or behave strangely?
+### Why sometimes the CCIP piper disappear or behave strangely?
 
 CCIP mode uses a waypoint (FYT) for target altitude reference for piper calculations.
 If an invalid FYT is selected or if the FYT is in the air and you're bellow it, the piper won't behave as you would expect it to, pointing to the ground.
